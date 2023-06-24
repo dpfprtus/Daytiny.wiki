@@ -1,7 +1,24 @@
 ## Information Submit<br>
-> [POST]
+> [POST] /user/submit
 
-- request<br>
-`                        `
+- request <br>
+```
+{
+   "phoneNumber": "0123456789",
+   "surveyList": '["A","B","C","D"]', 
+}   
+```
+                                 
 - response<br>
-`                        `
+```
+> 200 OK
+{
+   "message": "success",
+}
+
+> 400(Bad Request)
+{
+   "error" : "error occurred",
+}
+
+```
