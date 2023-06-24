@@ -21,4 +21,8 @@
    "error" : "error message",
 }
 
+>409(phone_number가 중복)
+{
+   "error" : "phonenumber duplicated",
+}
 ```
