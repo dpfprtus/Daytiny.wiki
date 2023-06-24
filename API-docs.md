@@ -4,7 +4,7 @@
 - request <br>
 ```
 {
-   "phoneNumber": "0123456789",
+   "phoneNumber": 0123456789,
    "surveyList": '["A","B","C","D"]', 
 }   
 ```
