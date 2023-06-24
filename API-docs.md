@@ -1,5 +1,5 @@
 ## Information Submit<br>
-> [POST] /api/user/submit
+> [POST] /api/user/survey
 
 - request <br>
 ```
