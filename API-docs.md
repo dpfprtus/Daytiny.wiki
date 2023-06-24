@@ -18,7 +18,7 @@
 
 > 400(Bad Request)
 {
-   "error" : "error occurred",
+   "error" : "error message",
 }
 
 ```
