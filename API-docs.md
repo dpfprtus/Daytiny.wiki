@@ -14,16 +14,16 @@
 ```
 > 200 OK
 {
-   "message": "success",
+   "message": "success"
 }
 
 > 400(Bad Request)
 {
-   "error" : "error message",
+   "error" : "error message"
 }
 
 >409(phone_number가 중복)
 {
-   "error" : "phonenumber duplicated",
+   "error" : "ER_DUP_ENTRY"
 }
 ```
