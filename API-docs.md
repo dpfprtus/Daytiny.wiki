@@ -4,9 +4,10 @@
 - request <br>
 ```
 {
-   "phoneNumber": "0123456789",
-   "surveyList": '["A","B","C","D"]', 
-}   
+    "phoneNumber" : "01056478911",
+    "surveyList" : "['A','B']"
+
+}  
 ```
                                  
 - response<br>
