@@ -22,8 +22,32 @@
    "error" : "error message"
 }
 
->409(phone_number가 중복)
+```
+
+## PhoneNumber Submit<br>
+> [POST] /api/user/phone
+
+- request <br>
+```
 {
-   "error" : "ER_DUP_ENTRY"
+    "phoneNumber" : "01056478911",
+}  
+```
+                                 
+- response<br>
+```
+> 200 OK
+{
+   "message": "Phone number is valid"
+}
+
+> 409(Duplicated)
+{
+   "error" : "Phone number is duplicated"
+}
+
+> 400(Bad Request)
+{
+   "error" : "error message"
 }
 ```
